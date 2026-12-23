@@ -14,7 +14,8 @@
 ---
 
 ### About me
-- 🎓 **CSE Undergraduate** at ITM SLS Baroda University.
+- 🎓 **Studying MSc AI Application and Innovation** at Imperial College London.
+- 🎓 **CSE Graduate** From ITM SLS Baroda University.
 - 🤖 **AI Automation Intern @ Inbotiq** — building end‑to‑end workflows, vector search, and Azure deployments.
 - 🧩 **Prev. Full‑Stack Intern @ Zero65** — Node.js APIs, Vue.js UIs, and market data integrations.
 - 🧪 **Research:** cancer imaging (CNNs + ViT) and **Mars entry trajectory optimization** (GA/PSO/PINNs).
